@@ -17,3 +17,8 @@ https://github.com/user-attachments/assets/940cbcd1-32ba-4d41-a9ab-091d15c64452
 
 https://github.com/user-attachments/assets/2982b64b-a100-4d5a-bee5-c737fd509d6f
 
+# qt-creator
+
+https://github.com/user-attachments/assets/10171080-aaba-43d7-b33b-f858063dfb3f
+
+
